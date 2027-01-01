@@ -38,7 +38,7 @@ jobs:
 
       # Ensure npm 11.5.1 or later is installed
       - name: Update NPM
-        run: npm install -g npm@latest
+        run: npm install -g npm@latest --min-release-age=3
 
       - name: Publish to NPM
         run: pnpm -r publish --access public --no-git-checks
